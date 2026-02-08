@@ -1,0 +1,95 @@
+{
+  "vehicles": [
+    {
+      "id": "1",
+      "marca": "Toyota",
+      "modelo": "Corolla 2024",
+      "precioPorDia": 45.00,
+      "imagenUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbpx0i6S7GguhsvCiow4X8Xj_kI7XjEwKM2rmAa-jDMBGdKhNzgdIux-OjzM3OIxsEbFOuVxLQtws91PMatER05Ami_C8n8PvZG1c-sOQXjxgEoKlkEbmZeGnLmcK_sBbM8OXh9Qbc47EQqQ7xIlx31z2wiLmLXLD14JNBmVTvG6eQSy7L0MU1yep3sg07/s1600-rw/01-2024_Corolla_XSE_WindChillPearl_053-1500x1000.jpg",
+      "estado": "disponible",
+      "categoria": "economico",
+      "capacidad": 5,
+      "transmision": "Automática",
+      "combustible": "Gasolina",
+      "isReserved": false
+    },
+    {
+      "id": "2",
+      "marca": "Honda",
+      "modelo": "CR-V 2024",
+      "precioPorDia": 65.00,
+      "imagenUrl": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800",
+      "estado": "disponible",
+      "categoria": "suv",
+      "capacidad": 7,
+      "transmision": "Automática",
+      "combustible": "Híbrido",
+      "isReserved": false
+    },
+    {
+      "id": "3",
+      "marca": "Mercedes-Benz",
+      "modelo": "Clase C 2024",
+      "precioPorDia": 120.00,
+      "imagenUrl": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800",
+      "estado": "disponible",
+      "categoria": "lujo",
+      "capacidad": 5,
+      "transmision": "Automática",
+      "combustible": "Gasolina Premium",
+      "isReserved": false
+    },
+    {
+      "id": "4",
+      "marca": "Ford",
+      "modelo": "Mustang GT 2024",
+      "precioPorDia": 95.00,
+      "imagenUrl": "https://savageonwheels.com/wp-content/uploads/2024/08/mustang-overall.jpg",
+      "estado": "disponible",
+      "categoria": "deportivo",
+      "capacidad": 4,
+      "transmision": "Manual",
+      "combustible": "Gasolina Premium",
+      "isReserved": false
+    },
+    {
+      "id": "5",
+      "marca": "Hyundai",
+      "modelo": "Elantra 2024",
+      "precioPorDia": 40.00,
+      "imagenUrl": "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=800",
+      "estado": "disponible",
+      "categoria": "economico",
+      "capacidad": 5,
+      "transmision": "Automática",
+      "combustible": "Gasolina",
+      "isReserved": false
+    },
+    {
+      "id": "6",
+      "marca": "Tesla",
+      "modelo": "Model 3 2024",
+      "precioPorDia": 85.00,
+      "imagenUrl": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=800",
+      "estado": "disponible",
+      "categoria": "lujo",
+      "capacidad": 5,
+      "transmision": "Automática",
+      "combustible": "Eléctrico",
+      "isReserved": false
+    },
+    {
+      "id": "7",
+      "marca": "Jeep",
+      "modelo": "Wrangler 2024",
+      "precioPorDia": 75.00,
+      "imagenUrl": "https://images.unsplash.com/photo-1606220838315-056192d5e927?w=800",
+      "estado": "disponible",
+      "categoria": "suv",
+      "capacidad": 5,
+      "transmision": "Automática",
+      "combustible": "Diésel",
+      "isReserved": false
+    }
+  ]
+}
